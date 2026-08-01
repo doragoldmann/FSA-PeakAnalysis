@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Input data
+*.fsa
+
+# Generated output
+*.csv
+*.png
+
+# VS Code settings
+.vscode/
